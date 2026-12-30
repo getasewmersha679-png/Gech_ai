@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GECH AI</title>
+<style>
+body{margin:0;background:#101827;color:white;font-family:Arial;text-align:center}
+header{background:#17243a;padding:25px}
+h1{color:#55d6ff}
+main{max-width:700px;margin:30px auto;padding:15px}
+.tool{background:#1c2b42;padding:20px;margin:10px;border-radius:12px}
+textarea{width:95%;padding:12px}
+button{padding:12px 25px;background:#16b9df;border:0;border-radius:8px}
+</style>
+</head>
+<body>
+<header>
+<h1>GECH AI</h1>
+<p>Your Smart Learning Assistant</p>
+</header>
+<main>
+<h2>Welcome to GECH AI</h2>
+<div class="tool">💬 AI Chat</div>
+<div class="tool">✍️ Writing Assistant</div>
+<div class="tool">🌍 English ↔ Amharic Translator</div>
+<div class="tool">📚 Study Assistant</div>
+<h2>Ask GECH AI</h2>
+<textarea id="question" rows="4" placeholder="Write your question..."></textarea>
+<br><br>
+<button onclick="sendMessage()">Send</button>
+<p id="answer">Your answer will appear here.</p>
+</main>
+<script>
+function sendMessage(){
+let q=document.getElementById("question").value.trim();
+document.getElementById("answer").innerText=q?
+"Your question: "+q+"\n\nGECH AI demo: AI service is not connected yet.":
+"Please write a question first.";
+}
+</script>
+</body>
+</html>
